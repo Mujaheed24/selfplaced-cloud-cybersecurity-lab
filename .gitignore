@@ -1,0 +1,13 @@
+*.pem
+*.tfstate
+*.tfstate.backup
+.env
+*.env
+.terraform/
+vault_pass.txt
+*.key
+credentials
+.aws/
+__pycache__/
+venv/
+*.pyc
